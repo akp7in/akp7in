@@ -11,7 +11,7 @@
       <stop offset="100%" stop-color="#00D2FF" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="violetAura" cx="84%" cy="46%" r="36%">
+    <radialGradient id="violetAura" cx="85%" cy="46%" r="36%">
       <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
       <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10" />
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
@@ -64,14 +64,14 @@
     .eyebrow { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; fill: #A78BFA; letter-spacing: 2.6px; }
     .hero-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-weight: 900; font-size: 52px; letter-spacing: 5px; fill: url(#textGrad); }
     .hero-role { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 14px; font-weight: 700; fill: #38BDF8; letter-spacing: 2px; }
-    .hero-meta { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10.5px; fill: #94A3B8; letter-spacing: 1.1px; }
-    .radar-core { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; fill: #F8FAFC; text-anchor: middle; letter-spacing: 1.2px; }
+    .hero-meta { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10.5px; fill: #94A3B8; letter-spacing: 0.9px; }
+    .radar-core { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; fill: #F8FAFC; text-anchor: middle; letter-spacing: 1px; }
     .radar-sub { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 8.5px; fill: #38BDF8; text-anchor: middle; letter-spacing: 1px; }
     .pill-txt { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; fill: #E2E8F0; }
 
-    .spin-1 { transform-origin: 825px 136px; animation: spinCW 22s linear infinite; }
-    .spin-2 { transform-origin: 825px 136px; animation: spinCCW 14s linear infinite; }
-    .sweep { transform-origin: 825px 136px; animation: spinCW 6s linear infinite; }
+    .spin-1 { transform-origin: 842px 136px; animation: spinCW 22s linear infinite; }
+    .spin-2 { transform-origin: 842px 136px; animation: spinCCW 14s linear infinite; }
+    .sweep { transform-origin: 842px 136px; animation: spinCW 6s linear infinite; }
     .blink { animation: pulseDot 1.9s ease-in-out infinite; }
     .float-a { animation: floatSoft 4s ease-in-out infinite; }
   </style>
@@ -110,49 +110,48 @@
     <circle cx="7" cy="6" r="4.5" fill="#10B981" class="blink" />
     <circle cx="7" cy="6" r="9" stroke="#10B981" stroke-width="1" opacity="0.45" />
     <text x="24" y="10" class="hud-status">SYSTEM ONLINE // TCS &#8226; BANGALORE, INDIA // SECURITY GATES: ENFORCED</text>
-    <text x="904" y="10" class="hud-id">ID: @AKP7IN // REV 2026.12</text>
+    <text x="904" y="10" class="hud-id">GITHUB: @AKP7IN // AZURE &amp; GCP</text>
   </g>
 
-  <!-- Hero Content (Left) -->
+  <!-- Hero Content (Left Zone with Generous Gutter) -->
   <g transform="translate(48, 76)">
     <text x="2" y="0" class="eyebrow">DEVSECOPS COMMAND CENTER</text>
     <text x="0" y="54" class="hero-name">AMIT PRADHAN</text>
     <rect x="2" y="68" width="290" height="3.5" rx="2" fill="url(#accentBar)" filter="url(#glow)" />
-    <text x="2" y="96" class="hero-role">AZURE DEVSECOPS ENGINEER &#8226; 5 YRS EXPERIENCE</text>
+    <text x="2" y="96" class="hero-role">AZURE DEVSECOPS ENGINEER &#8226; 5 YRS @ TCS</text>
     <text x="2" y="120" class="hero-meta">TERRAFORM IAC &#8226; AZURE DEVOPS YAML &#8226; CAF LANDING ZONES &#8226; HUB-SPOKE</text>
-    <text x="2" y="140" class="hero-meta">TFLINT &#8226; TFSEC &#8226; CHECKOV &#8226; TRIVY &#8226; GITLEAKS &#8226; TRUFFLEHOG &#8226; SONARQUBE &#8226; INFRACOST</text>
+    <text x="2" y="140" class="hero-meta">TFLINT &#8226; TFSEC &#8226; CHECKOV &#8226; TRIVY &#8226; GITLEAKS &#8226; TRUFFLEHOG &#8226; SONARQUBE</text>
   </g>
 
-  <!-- Animated Defense Radar Core (Right) -->
+  <!-- Animated Defense Radar Core (Right Zone: cx=842) -->
   <g>
-    <!-- Concentric Rings -->
-    <circle cx="825" cy="136" r="88" stroke="#1E293B" stroke-width="1.2" fill="#060D1F" fill-opacity="0.72" />
-    <circle cx="825" cy="136" r="76" stroke="url(#accentBar)" stroke-width="2" stroke-dasharray="22 8 8 8" class="spin-1" />
-    <circle cx="825" cy="136" r="60" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="10 6" opacity="0.75" class="spin-2" />
-    <circle cx="825" cy="136" r="44" stroke="#8B5CF6" stroke-width="1" opacity="0.45" />
+    <circle cx="842" cy="136" r="80" stroke="#1E293B" stroke-width="1.2" fill="#060D1F" fill-opacity="0.72" />
+    <circle cx="842" cy="136" r="69" stroke="url(#accentBar)" stroke-width="2" stroke-dasharray="22 8 8 8" class="spin-1" />
+    <circle cx="842" cy="136" r="54" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="10 6" opacity="0.75" class="spin-2" />
+    <circle cx="842" cy="136" r="40" stroke="#8B5CF6" stroke-width="1" opacity="0.45" />
 
     <!-- Radar Sweep Wedge -->
-    <path d="M 825 136 L 825 60 A 76 76 0 0 1 888 94 Z" fill="url(#radarSweep)" class="sweep" />
+    <path d="M 842 136 L 842 67 A 69 69 0 0 1 899 98 Z" fill="url(#radarSweep)" class="sweep" />
 
     <!-- Center Core -->
-    <circle cx="825" cy="136" r="36" fill="#0B162C" stroke="#38BDF8" stroke-width="1.3" filter="url(#glow)" />
-    <text x="825" y="132" class="radar-core">AZURE+GCP</text>
-    <text x="825" y="146" class="radar-sub">ZERO-TRUST</text>
+    <circle cx="842" cy="136" r="34" fill="#0B162C" stroke="#38BDF8" stroke-width="1.3" filter="url(#glow)" />
+    <text x="842" y="132" class="radar-core">AZURE+GCP</text>
+    <text x="842" y="146" class="radar-sub">ZERO-TRUST</text>
 
     <!-- Orbital Nodes -->
-    <circle cx="825" cy="48" r="4" fill="#00D2FF" class="blink" />
-    <circle cx="913" cy="136" r="4" fill="#10B981" class="blink" />
-    <circle cx="825" cy="224" r="4" fill="#8B5CF6" class="blink" />
-    <circle cx="737" cy="136" r="4" fill="#F59E0B" class="blink" />
+    <circle cx="842" cy="56" r="3.8" fill="#00D2FF" class="blink" />
+    <circle cx="922" cy="136" r="3.8" fill="#10B981" class="blink" />
+    <circle cx="842" cy="216" r="3.8" fill="#8B5CF6" class="blink" />
+    <circle cx="762" cy="136" r="3.8" fill="#F59E0B" class="blink" />
 
-    <!-- Floating Micro-Tags -->
+    <!-- Floating Cert Micro-Tags (Aligned Safely Right of x=752) -->
     <g class="float-a">
-      <rect x="862" y="54" width="66" height="18" rx="4" fill="#0F172A" stroke="#0284C7" stroke-width="0.9" />
-      <text x="895" y="66" font-family="'Fira Code', monospace" font-size="8.5" fill="#38BDF8" text-anchor="middle" font-weight="700">AZ-900</text>
+      <rect x="876" y="54" width="66" height="18" rx="4" fill="#0F172A" stroke="#0284C7" stroke-width="0.9" />
+      <text x="909" y="66" font-family="'Fira Code', monospace" font-size="8.5" fill="#38BDF8" text-anchor="middle" font-weight="700">AZ-900</text>
     </g>
     <g class="float-a">
-      <rect x="708" y="198" width="68" height="18" rx="4" fill="#0F172A" stroke="#059669" stroke-width="0.9" />
-      <text x="742" y="210" font-family="'Fira Code', monospace" font-size="8.5" fill="#34D399" text-anchor="middle" font-weight="700">GCP ACE</text>
+      <rect x="752" y="200" width="68" height="18" rx="4" fill="#0F172A" stroke="#059669" stroke-width="0.9" />
+      <text x="786" y="212" font-family="'Fira Code', monospace" font-size="8.5" fill="#34D399" text-anchor="middle" font-weight="700">GCP ACE</text>
     </g>
   </g>
 
@@ -163,22 +162,22 @@
   <g transform="translate(48, 250)">
     <rect x="0" y="0" width="176" height="30" rx="6" fill="#0F172A" stroke="#0284C7" stroke-width="1.1" />
     <circle cx="14" cy="15" r="3.5" fill="#38BDF8" />
-    <text x="26" y="19" class="pill-txt">5 YRS @ TCS</text>
+    <text x="26" y="19" class="pill-txt">TERRAFORM IAC</text>
 
-    <rect x="190" y="0" width="156" height="30" rx="6" fill="#0F172A" stroke="#059669" stroke-width="1.1" />
-    <circle cx="204" cy="15" r="3.5" fill="#34D399" />
-    <text x="216" y="19" class="pill-txt">AZURE &amp; GCP</text>
+    <rect x="190" y="0" width="186" height="30" rx="6" fill="#0F172A" stroke="#7C3AED" stroke-width="1.1" />
+    <circle cx="204" cy="15" r="3.5" fill="#A78BFA" />
+    <text x="216" y="19" class="pill-txt">AZURE DEVOPS YAML</text>
 
-    <rect x="360" y="0" width="166" height="30" rx="6" fill="#0F172A" stroke="#7C3AED" stroke-width="1.1" />
-    <circle cx="374" cy="15" r="3.5" fill="#A78BFA" />
-    <text x="386" y="19" class="pill-txt">TERRAFORM IAC</text>
+    <rect x="390" y="0" width="166" height="30" rx="6" fill="#0F172A" stroke="#E11D48" stroke-width="1.1" />
+    <circle cx="404" cy="15" r="3.5" fill="#FB7185" />
+    <text x="416" y="19" class="pill-txt">SHIFT-LEFT SEC</text>
 
-    <rect x="540" y="0" width="186" height="30" rx="6" fill="#0F172A" stroke="#0284C7" stroke-width="1.1" />
-    <circle cx="554" cy="15" r="3.5" fill="#38BDF8" />
-    <text x="566" y="19" class="pill-txt">AZURE DEVOPS YAML</text>
+    <rect x="570" y="0" width="160" height="30" rx="6" fill="#0F172A" stroke="#059669" stroke-width="1.1" />
+    <circle cx="584" cy="15" r="3.5" fill="#34D399" />
+    <text x="596" y="19" class="pill-txt">AZURE MONITOR</text>
 
-    <rect x="740" y="0" width="164" height="30" rx="6" fill="#0F172A" stroke="#E11D48" stroke-width="1.1" />
-    <circle cx="754" cy="15" r="3.5" fill="#FB7185" />
-    <text x="766" y="19" class="pill-txt" fill="#FECDD3">3x TCS AWARDS</text>
+    <rect x="744" y="0" width="160" height="30" rx="6" fill="#0F172A" stroke="#D97706" stroke-width="1.1" />
+    <circle cx="758" cy="15" r="3.5" fill="#FBBF24" />
+    <text x="770" y="19" class="pill-txt" fill="#FDE68A">3x TCS AWARDS</text>
   </g>
 </svg>

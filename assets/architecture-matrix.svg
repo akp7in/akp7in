@@ -17,8 +17,8 @@
     .hdr-r { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; fill: #34D399; text-anchor: end; letter-spacing: 1px; }
     .node-k { font-family: 'Fira Code', monospace; font-size: 9px; font-weight: 700; letter-spacing: 0.9px; }
     .node-t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12.5px; font-weight: 800; fill: #F8FAFC; }
-    .node-s { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #94A3B8; }
-    .foot { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #64748B; letter-spacing: 1px; }
+    .node-s { font-family: 'Fira Code', monospace; font-size: 9.3px; fill: #94A3B8; }
+    .foot { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #94A3B8; letter-spacing: 0.8px; }
   </style>
 
   <!-- Frame -->
@@ -30,8 +30,8 @@
   <!-- Connecting Data Buses -->
   <line x1="188" y1="126" x2="218" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
   <line x1="364" y1="126" x2="394" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
-  <line x1="572" y1="126" x2="602" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
-  <line x1="774" y1="126" x2="804" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+  <line x1="576" y1="126" x2="606" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+  <line x1="776" y1="126" x2="806" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
 
   <!-- Animated Data Packets -->
   <circle cx="188" cy="126" r="4" fill="#38BDF8">
@@ -42,12 +42,12 @@
     <animate attributeName="cx" values="364;394" dur="1.4s" begin="0.3s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.3s" repeatCount="indefinite" />
   </circle>
-  <circle cx="572" cy="126" r="4" fill="#FB7185">
-    <animate attributeName="cx" values="572;602" dur="1.4s" begin="0.6s" repeatCount="indefinite" />
+  <circle cx="576" cy="126" r="4" fill="#FB7185">
+    <animate attributeName="cx" values="576;606" dur="1.4s" begin="0.6s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.6s" repeatCount="indefinite" />
   </circle>
-  <circle cx="774" cy="126" r="4" fill="#34D399">
-    <animate attributeName="cx" values="774;804" dur="1.4s" begin="0.9s" repeatCount="indefinite" />
+  <circle cx="776" cy="126" r="4" fill="#34D399">
+    <animate attributeName="cx" values="776;806" dur="1.4s" begin="0.9s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.9s" repeatCount="indefinite" />
   </circle>
 
@@ -73,17 +73,17 @@
 
   <!-- Node 3: Workload Spoke -->
   <g transform="translate(394, 62)">
-    <rect x="0" y="0" width="178" height="128" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.4" />
+    <rect x="0" y="0" width="182" height="128" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.4" />
     <text x="12" y="22" class="node-k" fill="#FB7185">03 // SPOKE COMPUTE</text>
     <text x="12" y="44" class="node-t">Application Tier</text>
-    <text x="12" y="68" class="node-s">&#8226; App Service / Funcs</text>
+    <text x="12" y="68" class="node-s">&#8226; App Service &amp; Functions</text>
     <text x="12" y="88" class="node-s">&#8226; VMSS (Multi-AZ)</text>
-    <text x="12" y="108" class="node-s">&#8226; NSGs &amp; Load Bal.</text>
+    <text x="12" y="108" class="node-s">&#8226; NSGs &amp; Load Balancer</text>
   </g>
 
   <!-- Node 4: Private Data & IAM -->
-  <g transform="translate(602, 62)">
-    <rect x="0" y="0" width="172" height="128" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.4" />
+  <g transform="translate(606, 62)">
+    <rect x="0" y="0" width="170" height="128" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.4" />
     <text x="12" y="22" class="node-k" fill="#FBBF24">04 // DATA &amp; IAM</text>
     <text x="12" y="44" class="node-t">Private Backbone</text>
     <text x="12" y="68" class="node-s">&#8226; Private Endpoints</text>
@@ -92,8 +92,8 @@
   </g>
 
   <!-- Node 5: Observability & BCDR -->
-  <g transform="translate(804, 62)">
-    <rect x="0" y="0" width="164" height="128" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1.4" />
+  <g transform="translate(806, 62)">
+    <rect x="0" y="0" width="162" height="128" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1.4" />
     <text x="12" y="22" class="node-k" fill="#34D399">05 // OPS &amp; BCDR</text>
     <text x="12" y="44" class="node-t">Monitor &amp; Backup</text>
     <text x="12" y="68" class="node-s">&#8226; Azure Monitor</text>
