@@ -1,0 +1,117 @@
+<svg width="100%" height="265" viewBox="0 0 1000 265" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; fill: #38BDF8; letter-spacing: 1.2px; }
+    .hdr-r { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; fill: #34D399; text-anchor: end; letter-spacing: 1px; }
+    .node-k { font-family: 'Fira Code', monospace; font-size: 9px; font-weight: 700; letter-spacing: 0.9px; }
+    .node-t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12.5px; font-weight: 800; fill: #F8FAFC; }
+    .node-s { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #94A3B8; }
+    .foot { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #64748B; letter-spacing: 1px; }
+  </style>
+
+  <!-- Frame -->
+  <rect x="2" y="2" width="996" height="261" rx="12" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.5" />
+  <text x="32" y="28" class="hdr">ENTERPRISE REFERENCE BLUEPRINT // SUPPLY CHAIN &amp; IOT LOGISTICS ON AZURE HUB-SPOKE</text>
+  <text x="968" y="28" class="hdr-r">ZERO PUBLIC PAAS &#8226; PRIVATE BACKBONE</text>
+  <line x1="32" y1="40" x2="968" y2="40" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Connecting Data Buses -->
+  <line x1="188" y1="126" x2="218" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+  <line x1="364" y1="126" x2="394" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+  <line x1="572" y1="126" x2="602" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+  <line x1="774" y1="126" x2="804" y2="126" stroke="url(#flowGrad)" stroke-width="2" />
+
+  <!-- Animated Data Packets -->
+  <circle cx="188" cy="126" r="4" fill="#38BDF8">
+    <animate attributeName="cx" values="188;218" dur="1.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="364" cy="126" r="4" fill="#A78BFA">
+    <animate attributeName="cx" values="364;394" dur="1.4s" begin="0.3s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="572" cy="126" r="4" fill="#FB7185">
+    <animate attributeName="cx" values="572;602" dur="1.4s" begin="0.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="774" cy="126" r="4" fill="#34D399">
+    <animate attributeName="cx" values="774;804" dur="1.4s" begin="0.9s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Node 1: Plant Ops & IoT -->
+  <g transform="translate(32, 62)">
+    <rect x="0" y="0" width="156" height="128" rx="8" fill="#0F172A" stroke="#0284C7" stroke-width="1.4" />
+    <text x="12" y="22" class="node-k" fill="#38BDF8">01 // PLANT &amp; IOT</text>
+    <text x="12" y="44" class="node-t">Logistics Edge</text>
+    <text x="12" y="68" class="node-s">&#8226; Vehicle Tracking</text>
+    <text x="12" y="88" class="node-s">&#8226; Weighbridge Txns</text>
+    <text x="12" y="108" class="node-s">&#8226; Material Movement</text>
+  </g>
+
+  <!-- Node 2: Perimeter & Hub -->
+  <g transform="translate(218, 62)">
+    <rect x="0" y="0" width="146" height="128" rx="8" fill="#0F172A" stroke="#7C3AED" stroke-width="1.4" />
+    <text x="12" y="22" class="node-k" fill="#A78BFA">02 // HUB &amp; EDGE</text>
+    <text x="12" y="44" class="node-t">Inspection Layer</text>
+    <text x="12" y="68" class="node-s">&#8226; App Gateway + WAF</text>
+    <text x="12" y="88" class="node-s">&#8226; Azure Firewall</text>
+    <text x="12" y="108" class="node-s">&#8226; Bastion &amp; UDRs</text>
+  </g>
+
+  <!-- Node 3: Workload Spoke -->
+  <g transform="translate(394, 62)">
+    <rect x="0" y="0" width="178" height="128" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.4" />
+    <text x="12" y="22" class="node-k" fill="#FB7185">03 // SPOKE COMPUTE</text>
+    <text x="12" y="44" class="node-t">Application Tier</text>
+    <text x="12" y="68" class="node-s">&#8226; App Service / Funcs</text>
+    <text x="12" y="88" class="node-s">&#8226; VMSS (Multi-AZ)</text>
+    <text x="12" y="108" class="node-s">&#8226; NSGs &amp; Load Bal.</text>
+  </g>
+
+  <!-- Node 4: Private Data & IAM -->
+  <g transform="translate(602, 62)">
+    <rect x="0" y="0" width="172" height="128" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.4" />
+    <text x="12" y="22" class="node-k" fill="#FBBF24">04 // DATA &amp; IAM</text>
+    <text x="12" y="44" class="node-t">Private Backbone</text>
+    <text x="12" y="68" class="node-s">&#8226; Private Endpoints</text>
+    <text x="12" y="88" class="node-s">&#8226; Azure SQL &amp; Blob</text>
+    <text x="12" y="108" class="node-s">&#8226; Entra ID &amp; Key Vault</text>
+  </g>
+
+  <!-- Node 5: Observability & BCDR -->
+  <g transform="translate(804, 62)">
+    <rect x="0" y="0" width="164" height="128" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1.4" />
+    <text x="12" y="22" class="node-k" fill="#34D399">05 // OPS &amp; BCDR</text>
+    <text x="12" y="44" class="node-t">Monitor &amp; Backup</text>
+    <text x="12" y="68" class="node-s">&#8226; Azure Monitor</text>
+    <text x="12" y="88" class="node-s">&#8226; Log Analytics</text>
+    <text x="12" y="108" class="node-s">&#8226; LRS / ZRS / GRS</text>
+  </g>
+
+  <!-- Bottom Governance Bar -->
+  <line x1="32" y1="210" x2="968" y2="210" stroke="#1E293B" stroke-width="1" />
+  <rect x="32" y="220" width="222" height="28" rx="5" fill="#0F172A" stroke="#1E293B" />
+  <text x="143" y="238" class="foot" text-anchor="middle">PRIVATE DNS ZONES: LINKED</text>
+
+  <rect x="268" y="220" width="222" height="28" rx="5" fill="#0F172A" stroke="#1E293B" />
+  <text x="379" y="238" class="foot" text-anchor="middle">MANAGED IDENTITIES: ENABLED</text>
+
+  <rect x="504" y="220" width="222" height="28" rx="5" fill="#0F172A" stroke="#1E293B" />
+  <text x="615" y="238" class="foot" text-anchor="middle">AZURE BACKUP: RTO / RPO ALIGNED</text>
+
+  <rect x="740" y="220" width="228" height="28" rx="5" fill="#0F172A" stroke="#1E293B" />
+  <text x="854" y="238" class="foot" text-anchor="middle">COST MGMT: INFRACOST GATED</text>
+</svg>

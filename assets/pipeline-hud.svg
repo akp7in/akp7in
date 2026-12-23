@@ -1,0 +1,112 @@
+<svg width="100%" height="232" viewBox="0 0 1000 232" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <linearGradient id="pipeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="25%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#E11D48" />
+      <stop offset="75%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hdr { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; fill: #38BDF8; letter-spacing: 1.2px; }
+    .hdr-right { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; fill: #10B981; text-anchor: end; letter-spacing: 1px; }
+    .stage-num { font-family: 'Fira Code', monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 1px; }
+    .stage-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 800; fill: #F8FAFC; }
+    .stage-item { font-family: 'Fira Code', monospace; font-size: 10px; fill: #94A3B8; }
+    .foot-bar { font-family: 'Fira Code', monospace; font-size: 9.5px; fill: #64748B; letter-spacing: 1px; }
+  </style>
+
+  <!-- Container -->
+  <rect x="2" y="2" width="996" height="228" rx="12" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Header -->
+  <text x="36" y="28" class="hdr">SHIFT-LEFT DEVSECOPS PIPELINE ENGINE // AZURE DEVOPS MULTI-STAGE YAML &amp; TERRAFORM</text>
+  <text x="964" y="28" class="hdr-right">STATUS: GATES ENFORCED</text>
+  <line x1="36" y1="40" x2="964" y2="40" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Stage Connectors -->
+  <line x1="200" y1="116" x2="227" y2="116" stroke="url(#pipeLine)" stroke-width="2.2" />
+  <line x1="391" y1="116" x2="418" y2="116" stroke="url(#pipeLine)" stroke-width="2.2" />
+  <line x1="582" y1="116" x2="609" y2="116" stroke="url(#pipeLine)" stroke-width="2.2" />
+  <line x1="773" y1="116" x2="800" y2="116" stroke="url(#pipeLine)" stroke-width="2.2" />
+
+  <!-- Animated Data Packets Between Stages -->
+  <circle cx="200" cy="116" r="4" fill="#38BDF8">
+    <animate attributeName="cx" values="200;227" dur="1.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="391" cy="116" r="4" fill="#A78BFA">
+    <animate attributeName="cx" values="391;418" dur="1.2s" begin="0.25s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.25s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="582" cy="116" r="4" fill="#FB7185">
+    <animate attributeName="cx" values="582;609" dur="1.2s" begin="0.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="773" cy="116" r="4" fill="#34D399">
+    <animate attributeName="cx" values="773;800" dur="1.2s" begin="0.75s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.75s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Stage 1 -->
+  <g transform="translate(36, 58)">
+    <rect x="0" y="0" width="164" height="118" rx="8" fill="#0F172A" stroke="#0284C7" stroke-width="1.4" />
+    <text x="14" y="22" class="stage-num" fill="#38BDF8">01 // SOURCE &amp; PR</text>
+    <text x="14" y="44" class="stage-title">Azure Repos / Git</text>
+    <text x="14" y="66" class="stage-item">&#8226; Trunk-Based Flow</text>
+    <text x="14" y="84" class="stage-item">&#8226; Branch Policies</text>
+    <text x="14" y="102" class="stage-item">&#8226; CODEOWNERS / PR</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(227, 58)">
+    <rect x="0" y="0" width="164" height="118" rx="8" fill="#0F172A" stroke="#7C3AED" stroke-width="1.4" />
+    <text x="14" y="22" class="stage-num" fill="#A78BFA">02 // IAC &amp; LINT</text>
+    <text x="14" y="44" class="stage-title">Terraform Gates</text>
+    <text x="14" y="66" class="stage-item">&#8226; TFLint &amp; fmt</text>
+    <text x="14" y="84" class="stage-item">&#8226; tfsec &amp; Checkov</text>
+    <text x="14" y="102" class="stage-item">&#8226; Reusable Modules</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(418, 58)">
+    <rect x="0" y="0" width="164" height="118" rx="8" fill="#0F172A" stroke="#E11D48" stroke-width="1.4" />
+    <text x="14" y="22" class="stage-num" fill="#FB7185">03 // APP &amp; SECRETS</text>
+    <text x="14" y="44" class="stage-title">Shift-Left Scans</text>
+    <text x="14" y="66" class="stage-item">&#8226; Gitleaks/TruffleHog</text>
+    <text x="14" y="84" class="stage-item">&#8226; SonarQube &amp; Trivy</text>
+    <text x="14" y="102" class="stage-item">&#8226; SAST / DAST / SCA</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(609, 58)">
+    <rect x="0" y="0" width="164" height="118" rx="8" fill="#0F172A" stroke="#D97706" stroke-width="1.4" />
+    <text x="14" y="22" class="stage-num" fill="#FBBF24">04 // FINOPS &amp; GATE</text>
+    <text x="14" y="44" class="stage-title">Cost &amp; Approvals</text>
+    <text x="14" y="66" class="stage-item">&#8226; Infracost PR Diff</text>
+    <text x="14" y="84" class="stage-item">&#8226; Env Approvals</text>
+    <text x="14" y="102" class="stage-item">&#8226; Release Gates</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <g transform="translate(800, 58)">
+    <rect x="0" y="0" width="164" height="118" rx="8" fill="#0F172A" stroke="#059669" stroke-width="1.4" />
+    <text x="14" y="22" class="stage-num" fill="#34D399">05 // APPLY &amp; OBS</text>
+    <text x="14" y="44" class="stage-title">Azure Runtime</text>
+    <text x="14" y="66" class="stage-item">&#8226; Remote State Lock</text>
+    <text x="14" y="84" class="stage-item">&#8226; Managed Identity</text>
+    <text x="14" y="102" class="stage-item">&#8226; Monitor &amp; Drift</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="36" y1="194" x2="964" y2="194" stroke="#1E293B" stroke-width="1" />
+  <text x="36" y="213" class="foot-bar">SELF-HOSTED BUILD AGENTS: ACTIVE   &#8226;   REMOTE STATE LOCKING: ENABLED   &#8226;   DRIFT CHECK: SCHEDULED</text>
+</svg>

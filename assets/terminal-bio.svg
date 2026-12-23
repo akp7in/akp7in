@@ -1,0 +1,54 @@
+<svg width="100%" height="205" viewBox="0 0 1000 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040812" />
+      <stop offset="100%" stop-color="#0A1120" />
+    </linearGradient>
+    <linearGradient id="topGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace; font-size: 12.5px; }
+    .title { font-family: 'Fira Code', 'JetBrains Mono', monospace; font-size: 11px; fill: #94A3B8; text-anchor: middle; letter-spacing: 0.6px; }
+    .prompt { fill: #34D399; font-weight: 700; }
+    .cmd { fill: #F8FAFC; font-weight: 600; }
+    .key { fill: #38BDF8; }
+    .str { fill: #FDE68A; }
+    .val { fill: #C4B5FD; }
+    .dim { fill: #64748B; }
+    .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="2" y="2" width="996" height="201" rx="12" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5" />
+  <line x1="20" y1="2" x2="980" y2="2" stroke="url(#topGlow)" stroke-width="2" />
+
+  <!-- Titlebar -->
+  <rect x="3" y="3" width="994" height="32" rx="11" fill="#0F172A" />
+  <line x1="3" y1="35" x2="997" y2="35" stroke="#1E293B" stroke-width="1" />
+  <circle cx="24" cy="19" r="5.5" fill="#EF4444" />
+  <circle cx="42" cy="19" r="5.5" fill="#F59E0B" />
+  <circle cx="60" cy="19" r="5.5" fill="#10B981" />
+  <text x="500" y="23" class="title">amit@devsecops-control-plane: ~ &#8212; zsh (profile.yaml)</text>
+
+  <!-- Terminal Output -->
+  <g transform="translate(28, 60)" class="mono">
+    <text x="0" y="0"><tspan class="prompt">amit@azure-secops:~$</tspan> <tspan class="cmd">whoami --profile</tspan></text>
+
+    <text x="0" y="26"><tspan class="key">role:</tspan>        <tspan class="str">"Azure DevSecOps Engineer"</tspan>     <tspan class="dim">|</tspan>  <tspan class="key">org:</tspan>       <tspan class="str">"Tata Consultancy Services (TCS)"</tspan></text>
+    <text x="0" y="49"><tspan class="key">experience:</tspan>  <tspan class="val">"5 Years (Feb 2022 &#8211; Present)"</tspan>  <tspan class="dim">|</tspan>  <tspan class="key">location:</tspan>  <tspan class="str">"Bangalore, India"</tspan></text>
+    <text x="0" y="72"><tspan class="key">clouds:</tspan>      <tspan class="val">["Microsoft Azure", "GCP"]</tspan>       <tspan class="dim">|</tspan>  <tspan class="key">iac_cicd:</tspan>  <tspan class="val">["Terraform", "Azure DevOps YAML", "GitHub Actions"]</tspan></text>
+    <text x="0" y="95"><tspan class="key">certs:</tspan>       <tspan class="str">["AZ-900", "GCP ACE", "AZ-400 (In Progress)"]</tspan></text>
+    <text x="0" y="118"><tspan class="key">awards:</tspan>      <tspan class="val">["On The Spot", "Service Commitment", "Champion of Equity"]</tspan>  <tspan class="dim"># 3x TCS Honors</tspan></text>
+  </g>
+
+  <g transform="translate(28, 190)" class="mono">
+    <text x="0" y="0"><tspan class="prompt">amit@azure-secops:~$</tspan> <tspan class="cmd">_</tspan></text>
+    <rect x="168" y="-11" width="8" height="14" fill="#38BDF8" class="cursor" />
+  </g>
+</svg>

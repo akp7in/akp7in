@@ -1,0 +1,55 @@
+<svg width="100%" height="96" viewBox="0 0 1000 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <linearGradient id="footerLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#00D2FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="1" />
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="fBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .footer-quote {
+      font-family: 'Fira Code', 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      fill: #94A3B8;
+      text-anchor: middle;
+    }
+    .footer-author {
+      font-weight: 700;
+      fill: #38BDF8;
+    }
+  </style>
+
+  <rect x="2" y="2" width="996" height="92" rx="10" fill="url(#footerBg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <line x1="20" y1="2" x2="980" y2="2" stroke="url(#footerLine)" stroke-width="2" filter="url(#fBlur)" />
+
+  <path d="M 12 24 L 12 12 L 24 12" stroke="#00D2FF" stroke-width="1.5" fill="none" />
+  <path d="M 988 24 L 988 12 L 976 12" stroke="#00D2FF" stroke-width="1.5" fill="none" />
+  <path d="M 12 72 L 12 84 L 24 84" stroke="#00D2FF" stroke-width="1.5" fill="none" />
+  <path d="M 988 72 L 988 84 L 976 84" stroke="#00D2FF" stroke-width="1.5" fill="none" />
+
+  <text x="500" y="44" class="footer-quote">
+    "AUTOMATE WITH TERRAFORM, SECURE AT EVERY GATE, DELIVER WITH RELIABILITY."
+  </text>
+  <text x="500" y="66" class="footer-quote footer-author">
+    &#8212; AMIT PRADHAN &#8226; AZURE DEVSECOPS ENGINEER &#8226; @AKP7IN &#8212;
+  </text>
+</svg>
